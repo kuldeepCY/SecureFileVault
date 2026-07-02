@@ -1,0 +1,28 @@
+# Compiled Java classes
+out/
+target/
+*.class
+
+# AES secret key — NEVER commit this, it can decrypt all uploaded files
+secret.key
+
+# Encrypted file storage — this is user data, not source code
+vault_storage/
+
+# Downloaded/decrypted files created during testing
+downloads/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# IDE-specific files
+.vscode/
+.idea/
+*.iml
+
+# Maven build artifacts (if Maven is used)
+*.log
+
+# Temporary helper file used by run.bat
+sources.txt
